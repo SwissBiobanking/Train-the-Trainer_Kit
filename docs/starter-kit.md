@@ -3,7 +3,7 @@
 ## Videos
 
 1. **SBP NORMA Label and SBP OPTIMA Label: what they mean** — overview videos
-2. **SQAN videos** — one for evaluators and one for biobanks
+2. **SQAN videos** — one for assessors and one for biobanks
 3. **How to perform a compliance review, step by step** — screen recording with voice-over
 
 !!! note "Coming soon"
@@ -21,7 +21,7 @@
 ## Documents & templates
 
 1. [Methods and tools for the label compliance review (friendly audit)](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQB8feFFBfIaSZsQlvJ27cmhAR7dYLtXLixleD6iSZ7AwiM?e=4cTo4h){ target="_blank" }
-2. [Code of conduct for SBP label evaluators](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQAlfN_DUTmBR5UdZJIXVDsQATBSQSitBaS2PLuwj-i-bwU?e=ZD1mAK){ target="_blank" }
+2. [Code of conduct for SBP label assessors](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQAlfN_DUTmBR5UdZJIXVDsQATBSQSitBaS2PLuwj-i-bwU?e=ZD1mAK){ target="_blank" }
 3. [Common mistakes in compliance reviews](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQBX0EVtldnXSrFvl8Sj2H7yAb83IvNOIAsJT_tt11tFUKs?e=prsTV8){ target="_blank" }
 4. [Overview of the label process — SBP NORMA & SBP OPTIMA](https://swissbiobanking-my.sharepoint.com/:b:/g/personal/valeria_dicola_swissbiobanking_ch/IQAfOQzynlS_TYGCYHH9qYx-AWR6fVSx8zO7NRT0rc9HYRg?e=xEvXGN){ target="_blank" }
 5. [FAQ — biobank SQAN](https://swissbiobanking.sharepoint.com/:b:/g/IQBXGbzxBs2DVrLvSDFsW0_7Afd2Sv7RWlZcPkGCOK-c7UA?e=KPcCgh){ target="_blank" }

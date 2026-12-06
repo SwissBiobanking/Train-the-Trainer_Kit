@@ -1,6 +1,6 @@
 # Biobank Assessment Training Kit
 
-*for SBP NORMA and SBP OPTIMA Label evaluators*
+*for SBP NORMA and SBP OPTIMA Label assessors*
 
 Website: https://swissbiobanking.github.io/Train-the-Trainer_Kit/
 

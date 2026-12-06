@@ -4,7 +4,7 @@ icon: lucide/rocket
 
 # Biobank Assessment Training Kit
 
-<p class="subtitle">for SBP NORMA and SBP OPTIMA Label evaluators</p>
+<p class="subtitle">for SBP NORMA and SBP OPTIMA Label assessors</p>
 
 <div class="logo-row">
   <a href="https://swissbiobanking.ch/" target="_blank"><img src="assets/images/logo-sbp.png" alt="Swiss Biobanking Platform"></a>
@@ -12,7 +12,7 @@ icon: lucide/rocket
   <img class="logo-swiss-czech" src="assets/images/logo-swiss-czech.png" alt="Swiss-Czech Cooperation Programme">
 </div>
 
-A **training programme** for new evaluators on how to assess biobanks for the **SBP NORMA Label** and the **SBP OPTIMA Label** of the Swiss Biobanking Platform (SBP).
+A **training programme** for new assessors on how to assess biobanks for the **SBP NORMA Label** and the **SBP OPTIMA Label** of the Swiss Biobanking Platform (SBP).
 
 ## The SBP Labels
 
@@ -46,7 +46,7 @@ The Swiss Biobanking Platform offers three labels, reflecting increasing levels 
 
 </div>
 
-This kit trains evaluators for **NORMA** and **OPTIMA**. See [Module 1](modules/module-1.md) for details, or [swissbiobanking.ch/labels](https://swissbiobanking.ch/labels/){ target="_blank" }.
+This kit trains assessors for **NORMA** and **OPTIMA**. See [Module 1](modules/module-1.md) for details, or [swissbiobanking.ch/labels](https://swissbiobanking.ch/labels/){ target="_blank" }.
 
 ## About the CS-BIQ project
 
@@ -74,7 +74,7 @@ In the area of quality, the Swiss evaluation system (the SBP **VITA**, **NORMA**
 
     ---
 
-    What you will know, be able to do, and how you will work as an evaluator.
+    What you will know, be able to do, and how you will work as an assessor.
 
     [Learning objectives](objectives.md)
 
@@ -111,7 +111,7 @@ Start with the **Learning objectives**, using the **Next** button at the bottom 
 1. Understanding the SBP Labels (SBP NORMA Label and SBP OPTIMA Label)
 2. SQAN training
 3. Compliance review techniques & tools
-4. Practical case studies
+4. Common mistakes in compliance reviews
 5. Professional conduct & compliance review rules
 
 Keep the **Starter kit** and the **Step-by-step guideline** at hand: you will use them during the training and in your first compliance reviews.

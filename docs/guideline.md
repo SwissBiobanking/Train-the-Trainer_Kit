@@ -1,4 +1,4 @@
-# Step-by-step guideline for new evaluators
+# Step-by-step guideline for new assessors
 
 This is the **workflow** you will learn during the training and follow in every compliance review.
 

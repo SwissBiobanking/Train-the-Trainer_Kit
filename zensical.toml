@@ -2,7 +2,7 @@
 site_url = "https://swissbiobanking.github.io/Train-the-Trainer_Kit/"
 site_name = "Biobank Assessment Training Kit"
 copyright = "© Swiss Biobanking Platform (SBP) · CS-BIQ project (8K0204), supported by Switzerland through the Swiss-Czech Cooperation Programme"
-site_description = "Training kit for new SBP evaluators: how to assess biobanks for the SBP NORMA and SBP OPTIMA Labels"
+site_description = "Training kit for new SBP assessors: how to assess biobanks for the SBP NORMA and SBP OPTIMA Labels"
 site_author = "Valeria Di Cola"
 
 repo_url = "https://github.com/SwissBiobanking/Train-the-Trainer_Kit"
@@ -15,7 +15,7 @@ nav = [
     { "Module 1 — Understanding the SBP Labels" = "modules/module-1.md" },
     { "Module 2 — SQAN training" = "modules/module-2.md" },
     { "Module 3 — Compliance review techniques & tools" = "modules/module-3.md" },
-    { "Module 4 — Practical case studies" = "modules/module-4.md" },
+    { "Module 4 — Common mistakes in compliance reviews" = "modules/module-4.md" },
     { "Module 5 — Professional conduct & review rules" = "modules/module-5.md" },
   ] },
   { "Starter kit" = "starter-kit.md" },

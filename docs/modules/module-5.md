@@ -9,4 +9,4 @@
 
 ## Material
 
-- [Code of conduct for SBP label evaluators (Word)](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQAlfN_DUTmBR5UdZJIXVDsQATBSQSitBaS2PLuwj-i-bwU?e=ZD1mAK){ target="_blank" }
+- [Code of conduct for SBP label assessors (Word)](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQAlfN_DUTmBR5UdZJIXVDsQATBSQSitBaS2PLuwj-i-bwU?e=ZD1mAK){ target="_blank" }

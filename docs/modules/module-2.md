@@ -1,6 +1,6 @@
 # Module 2 — SQAN training
 
-The **biobankSQAN** is the online platform developed by the Swiss Biobanking Platform (SBP) where biobanks register, describe their organisation and practices, and receive a quality score. It is the **starting point of every SBP Label**: as an evaluator, you will work with a biobank's SQAN answers and score before every compliance review.
+The **biobankSQAN** is the online platform developed by the Swiss Biobanking Platform (SBP) where biobanks register, describe their organisation and practices, and receive a quality score. It is the **starting point of every SBP Label**: as an assessor, you will work with a biobank's SQAN answers and score before every compliance review.
 
 ## Topics
 
@@ -123,7 +123,7 @@ Quality assurance management
 
 **Following progress:** an audit trail records profile updates and changes to the answers, so improvements can be followed over time, globally or per category, as graphs in the *Quality indicators* tab.
 
-!!! tip "For evaluators"
+!!! tip "For assessors"
     - Before a compliance review, check that the biobank has answered **all questions marked with the symbol of the label** it applies for.
     - Remember that the answers should describe **current practice**: the document review and the on-site visit are where you verify this.
     - Use the score per category to decide where to focus your interview questions and observations.
