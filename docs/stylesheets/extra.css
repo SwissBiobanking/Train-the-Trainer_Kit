@@ -90,3 +90,6 @@
 .evidence-steps span:nth-child(3) { background: #0000c8; }
 .evidence-steps span:nth-child(4) { background: #2a2ae6; }
 .evidence-steps span:nth-child(5) { background: #4d4dff; }
+
+/* Module 5: signature table with room to write */
+.md-typeset table:not([class]) td:empty { min-width: 16rem; height: 2.2rem; }
