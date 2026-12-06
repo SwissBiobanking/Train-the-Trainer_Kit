@@ -2,16 +2,23 @@
 
 ## Videos
 
-1. **SBP NORMA Label and SBP OPTIMA Label: what they mean** — overview videos
-2. **SQAN videos** — one for assessors and one for biobanks
-3. **How to perform a compliance review, step by step** — screen recording with voice-over
+### SBP NORMA and SBP OPTIMA Labels: what they mean
+
+**CS-BIQ — Quality Label NORMA**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252387584?h=17941d7448" title="CS-BIQ - Quality Label NORMA" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+**CS-BIQ — Quality Label OPTIMA**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252392561?h=f071447d97" title="CS-BIQ - Quality Label OPTIMA" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
 
 !!! note "Coming soon"
-    The videos will be added here.
-
-<!-- To embed a Vimeo video, replace VIDEO_ID and paste:
-<div style="position:relative;padding-top:56.25%"><iframe src="https://player.vimeo.com/video/VIDEO_ID" style="position:absolute;inset:0;width:100%;height:100%" frameborder="0" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
--->
+    - **SQAN videos** — one for assessors and one for biobanks
+    - **How to perform a compliance review, step by step** — screen recording with voice-over
 
 ## Checklists
 
