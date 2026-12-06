@@ -15,8 +15,8 @@
 
 ## Checklists
 
-1. [SBP NORMA Label checklist (Excel)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/IQBCVvPhjOaXRJJNro3i52NwAXZ_iMnr60jSYrHHjmUBmJ8?e=4kaABD){ target="_blank" }
-2. [SBP OPTIMA Label checklist (Excel)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/IQDn3JBNC74xT5UJzwnKx7WdAQZNBqmG1gHogzeRAwM_wak?e=d8WxVK){ target="_blank" }
+1. [SBP NORMA Label checklist (Excel, SBP team only)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/IQDJ6S-btOaZRZTfPHESbxdFASX2Edt_x02CelhPn5Np3zI?e=vf1R79){ target="_blank" }
+2. [SBP OPTIMA Label checklist (Excel, SBP team only)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/IQDDiOAPgJ97ToOWmNhqo5skAY3xyLtYb687NIiD4vYJws0?e=sFe23v){ target="_blank" }
 
 ## Documents & templates
 
