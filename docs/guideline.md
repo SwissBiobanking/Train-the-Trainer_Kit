@@ -3,7 +3,7 @@
 This is the **workflow** you will learn during the training and follow in every compliance review.
 
 !!! tip "Before you start"
-    Read [Common mistakes in compliance reviews](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQBX0EVtldnXSrFvl8Sj2H7yAb83IvNOIAsJT_tt11tFUKs?e=prsTV8){ target="_blank" } — it shows the pitfalls to avoid at each step.
+    Read [Module 4 — Common mistakes in compliance reviews](modules/module-4.md) — it shows the pitfalls to avoid at each step.
 
 ## Step 1 — Prepare the compliance review
 
