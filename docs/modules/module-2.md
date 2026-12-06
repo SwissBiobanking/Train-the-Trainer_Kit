@@ -55,18 +55,18 @@ Any type of biobank can register and evaluate its organisation in the biobankSQA
 
 === "Governance (ethical and legal)"
 
-    - Human Research Act (HRA), 30 September 2011
-    - Human Research Ordinance (HRO), 20 September 2013
-    - Declaration of Taipei (WMA), October 2016
-    - Council of Europe Recommendation CM/Rec(2016)6 on research on biological materials of human origin, 16 May 2016
+    - [Human Research Act (HRA), 30 September 2011](https://www.bag.admin.ch/en/human-research-legislation){ target="_blank" }
+    - [Human Research Ordinance (HRO), 20 September 2013](https://www.bag.admin.ch/en/human-research-legislation){ target="_blank" }
+    - [Declaration of Taipei (WMA), October 2016](https://www.wma.net/policies-post/wma-declaration-of-taipei-on-ethical-considerations-regarding-health-databases-and-biobanks/){ target="_blank" }
+    - [Council of Europe Recommendation CM/Rec(2016)6 on research on biological materials of human origin, 16 May 2016](https://search.coe.int/cm/Pages/result_details.aspx?ObjectId=090000168064e8ff){ target="_blank" }
 
 === "Quality (Good Biobanking Practices)"
 
-    - OECD guidelines for biological resource centres, 2007
-    - IARC guidelines for biobanks, 2017
-    - ISBER best practices for repositories, 2018
-    - NF S 96-900 standard for the management of biological resource centres, 2011
-    - ISO 9001 standard for quality management systems, 2015
+    - [OECD Best Practice Guidelines for Biological Resource Centres, 2007](https://www.oecd.org/en/publications/oecd-best-practice-guidelines-for-biological-resource-centres_9789264128767-en.html){ target="_blank" }
+    - [IARC Common Minimum Technical Standards and Protocols for Biobanks Dedicated to Cancer Research, 2017](https://publications.iarc.who.int/551){ target="_blank" }
+    - [ISBER Best Practices: Recommendations for Repositories, 4th edition, 2018](https://www.isber.org/page/BPR){ target="_blank" } (a 5th edition is now available)
+    - NF S 96-900 standard for the management of biological resource centres, 2011 (French standard, available for purchase from AFNOR)
+    - [ISO 9001:2015 Quality management systems — Requirements](https://www.iso.org/standard/62085.html){ target="_blank" } (since replaced by ISO 9001:2026)
 
     !!! note "SQAN and ISO 20387"
         The SQAN criteria were defined before ISO 20387:2018 was published, so the standard is not one of their references. Many SQAN requirements are nevertheless consistent with ISO 20387, which is the main reference for the SBP NORMA and OPTIMA Labels (see [Module 1](module-1.md)).
