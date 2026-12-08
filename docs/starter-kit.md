@@ -67,4 +67,4 @@ A short video series on the biobankSQAN, to watch in order. The same videos are 
 5. [FAQ — biobank SQAN](https://swissbiobanking.sharepoint.com/:b:/g/IQBXGbzxBs2DVrLvSDFsW0_7Afd2Sv7RWlZcPkGCOK-c7UA?e=KPcCgh){ target="_blank" }
 6. Compliance review report template *(coming soon)*
 7. SQAN scoring grid *(coming soon)*
-8. Label certificates *(coming soon)*
+8. [SBP Label certificate template (Canva, SBP team only)](https://canva.link/1m12fjsq6ttj5s9){ target="_blank" }
