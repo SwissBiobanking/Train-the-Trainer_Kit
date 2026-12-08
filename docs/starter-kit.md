@@ -18,7 +18,37 @@
 
 ### SQAN videos
 
-The biobankSQAN video series is in [Module 2](modules/module-2.md#videos).
+A short video series on the biobankSQAN, to watch in order. The same videos are in [Module 2](modules/module-2.md#videos).
+
+**1. Introduction SQAN**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252383634?h=83318cf432" title="1. Introduction SQAN" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+**2. Accessing SQAN**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252383611?h=6b3142f9f1" title="2. Accessing SQAN" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+**3a. SQAN — Public and user view**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252383607?h=92f40568c8" title="3a. SQAN - Public and user view" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+**3b. SQAN — Admin view**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252383608?h=15b5833cfa" title="3b. SQAN - Admin view" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+**4. SQAN — Tips and conclusion**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252383609?h=d3b5222e3f" title="4. SQAN - Tips and conclusion" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
 
 !!! note "Coming soon"
     - **How to perform a compliance review, step by step** — screen recording with voice-over
