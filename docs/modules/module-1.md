@@ -92,3 +92,17 @@ The SBP Labels are **not** an ISO accreditation, which can only be granted by an
 [![Overview of the SBP label process: from registration in the Biobank SQAN to the SBP NORMA and SBP OPTIMA Labels](../assets/images/label-process-overview.png){ .process-figure }](../assets/images/label-process-overview.png){ target="_blank" }
 <figcaption>The SBP label process, step by step. Click the image to open it full size.</figcaption>
 </figure>
+
+## Videos
+
+**CS-BIQ — Quality Label NORMA**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252387584?h=17941d7448" title="CS-BIQ - Quality Label NORMA" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+**CS-BIQ — Quality Label OPTIMA**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252392561?h=f071447d97" title="CS-BIQ - Quality Label OPTIMA" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
