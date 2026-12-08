@@ -119,6 +119,13 @@ Keep the **Starter kit** and the **Step-by-step guideline** at hand: you will us
 !!! info "Access to documents"
     Some documents in this kit are stored on the SBP SharePoint. You may need to sign in with your SBP account to open them.
 
+## Authors
+
+- **Valeria Di Cola** — ORCID [0000-0003-2925-8366](https://orcid.org/0000-0003-2925-8366){ target="_blank" }
+- **Sabine Bavamian** — ORCID [0000-0003-1661-7817](https://orcid.org/0000-0003-1661-7817){ target="_blank" }
+- **Josephine Uldry** — ORCID [0000-0001-5687-2324](https://orcid.org/0000-0001-5687-2324){ target="_blank" }
+- **Lou Ferraton Walder** — ORCID [0009-0001-1890-3676](https://orcid.org/0009-0001-1890-3676){ target="_blank" }
+
 ---
 
 !!! quote "Disclaimer"
