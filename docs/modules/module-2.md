@@ -132,5 +132,38 @@ Quality assurance management
 
 - [biobankSQAN](https://www.biobanksqan.ch){ target="_blank" }
 - [FAQ — biobankSQAN (PDF)](https://swissbiobanking.sharepoint.com/:b:/g/IQBXGbzxBs2DVrLvSDFsW0_7Afd2Sv7RWlZcPkGCOK-c7UA?e=KPcCgh){ target="_blank" }
-- SQAN videos — see the [Starter kit](../starter-kit.md#videos)
 - Questions about the biobankSQAN: [bbsqan@swissbiobanking.ch](mailto:bbsqan@swissbiobanking.ch)
+
+## Videos
+
+A short video series on the biobankSQAN, to watch in order.
+
+**1. Introduction SQAN**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252383634?h=83318cf432" title="1. Introduction SQAN" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+**2. Accessing SQAN**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252383611?h=6b3142f9f1" title="2. Accessing SQAN" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+**3a. SQAN — Public and user view**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252383607?h=92f40568c8" title="3a. SQAN - Public and user view" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+**3b. SQAN — Admin view**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252383608?h=15b5833cfa" title="3b. SQAN - Admin view" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+**4. SQAN — Tips and conclusion**
+
+<div class="video-embed">
+  <iframe src="https://player.vimeo.com/video/1252383609?h=d3b5222e3f" title="4. SQAN - Tips and conclusion" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>

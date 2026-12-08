@@ -16,8 +16,11 @@
   <iframe src="https://player.vimeo.com/video/1252392561?h=f071447d97" title="CS-BIQ - Quality Label OPTIMA" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
 </div>
 
+### SQAN videos
+
+The biobankSQAN video series is in [Module 2](modules/module-2.md#videos).
+
 !!! note "Coming soon"
-    - **SQAN videos** — one for assessors and one for biobanks
     - **How to perform a compliance review, step by step** — screen recording with voice-over
 
 ## Checklists
