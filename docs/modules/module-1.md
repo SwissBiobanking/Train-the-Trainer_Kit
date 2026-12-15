@@ -49,17 +49,12 @@ The Swiss Biobanking Platform (SBP) offers three labels, reflecting increasing l
 
 **What the compliance review covers:**
 
-Resources and infrastructure
-:   Facilities, equipment and the infrastructure supporting biobank operations.
-
-Personnel and competencies
-:   Staff, responsibilities, training and competencies.
-
-Process management
-:   The whole sample life cycle, from collection through processing, storage and transport to distribution.
-
-Methods and quality control
-:   Validation of methods and the quality control strategy.
+| Area | What the assessor looks at |
+|---|---|
+| **Resources and infrastructure** | Facilities, equipment and the infrastructure supporting biobank operations |
+| **Personnel and competencies** | Staff, responsibilities, training and competencies |
+| **Process management** | The whole sample life cycle: collection, processing, storage, transport and distribution |
+| **Methods and quality control** | Validation of methods and the quality control strategy |
 
 **Support documents** for biobanks, from the [SBP document library](https://swissbiobanking.ch/documents/){ target="_blank" }:
 
@@ -87,17 +82,12 @@ Methods and quality control
 
 **What the compliance review covers:**
 
-Quality governance
-:   How quality is organised and steered in the biobank.
-
-Documentation and information management
-:   Control of documents and records, and management of information.
-
-Continuous improvement
-:   Management reviews, internal audits and handling of non-conformities.
-
-Risk and sustainability
-:   Risk management, biosafety, business model and cost recovery.
+| Area | What the assessor looks at |
+|---|---|
+| **Quality governance** | How quality is organised and steered in the biobank |
+| **Documentation and information management** | Control of documents and records, and management of information |
+| **Continuous improvement** | Management reviews, internal audits and handling of non-conformities |
+| **Risk and sustainability** | Risk management, biosafety, business model and cost recovery |
 
 **Support documents** for biobanks, from the [SBP document library](https://swissbiobanking.ch/documents/){ target="_blank" }:
 
