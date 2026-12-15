@@ -4,7 +4,7 @@ icon: lucide/rocket
 
 # Biobank Assessment Training Kit
 
-<p class="subtitle">for SB NORMA and SB OPTIMA Label assessors</p>
+<p class="subtitle">for SBP NORMA and SBP OPTIMA Label assessors</p>
 
 <div class="logo-row">
   <a href="https://swissbiobanking.ch/" target="_blank"><img src="assets/images/logo-sbp.png" alt="Swiss Biobanking"></a>
@@ -12,9 +12,9 @@ icon: lucide/rocket
   <img class="logo-swiss-czech" src="assets/images/logo-swiss-czech.png" alt="Swiss-Czech Cooperation Programme">
 </div>
 
-A **training programme** for new assessors on how to assess biobanks for the **SB NORMA Label** and the **SB OPTIMA Label** of Swiss Biobanking (SB).
+A **training programme** for new assessors on how to assess biobanks for the **SBP NORMA Label** and the **SBP OPTIMA Label** of Swiss Biobanking (SBP).
 
-## The SB Labels
+## The SBP Labels
 
 Swiss Biobanking offers three labels, reflecting increasing levels of operational maturity:
 
@@ -52,7 +52,7 @@ This kit trains assessors for **NORMA** and **OPTIMA**. See [Module 1](modules/m
 
 **CS-BIQ — Czech-Swiss Biobank Infrastructure Initiative for FAIR Data and Quality** connects the national nodes of BBMRI-ERIC in Czechia (**BBMRI.cz**) and Switzerland (**BBMRI.ch**, represented by Swiss Biobanking). It aims to strengthen the quality and interoperability of biobanking activities in both countries, through biospecimen quality, FAIR data and a shared ethical and legal framework.
 
-In the area of quality, the Swiss Quality evaluation system (the SB Labels **NORMA** and **OPTIMA**) is applied to Czech pilot biobanks to help them in the preparation of the **BBMRI-ERIC Quality Label** or **ISO 20387 accreditation**. **This training kit is part of that competency transfer.**
+In the area of quality, the Swiss Quality evaluation system (the SBP Labels **NORMA** and **OPTIMA**) is applied to Czech pilot biobanks to help them in the preparation of the **BBMRI-ERIC Quality Label** or **ISO 20387 accreditation**. **This training kit is part of that competency transfer.**
 
 ??? info "The two forms of quality recognition"
     **BBMRI-ERIC Quality Label:** awarded for specific processes or biospecimen types within a biobank, based on the Self-Assessment Survey (SAS) and a follow-up audit by BBMRI-ERIC. It confirms that the evaluated process meets European quality standards and is suitable for research use.
@@ -63,7 +63,7 @@ In the area of quality, the Swiss Quality evaluation system (the SB Labels **NOR
 |---|---|
 | **Funding** | Czech-Swiss Research Infrastructure Initiative, call 8K2502 |
 | **Duration** | 36 months, March 2026 – February 2029 |
-| **Swiss partner** | Swiss Biobanking (SB) |
+| **Swiss partner** | Swiss Biobanking (SBP) |
 | **Czech partner** | BBMRI.cz, represented by MMCI |
 
 ## What this kit includes
@@ -108,7 +108,7 @@ In the area of quality, the Swiss Quality evaluation system (the SB Labels **NOR
 
 Start with the **Learning objectives**, using the **Next** button at the bottom right of this page or the menu on the left. Then follow the modules in order:
 
-1. Understanding the SB Labels (SB NORMA Label and SB OPTIMA Label)
+1. Understanding the SBP Labels (SBP NORMA Label and SBP OPTIMA Label)
 2. SQAN training
 3. Compliance review techniques & tools
 4. Common mistakes in compliance reviews
@@ -117,7 +117,7 @@ Start with the **Learning objectives**, using the **Next** button at the bottom 
 Keep the **Starter kit** and the **Step-by-step guideline** at hand: you will use them during the training and in your first compliance reviews.
 
 !!! info "Access to documents"
-    Some documents in this kit are stored on the SB SharePoint. You may need to sign in with your SB account to open them.
+    Some documents in this kit are stored on the SBP SharePoint. You may need to sign in with your SBP account to open them.
 
 ## Authors
 
