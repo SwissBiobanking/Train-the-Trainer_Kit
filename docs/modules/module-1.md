@@ -19,7 +19,29 @@ The Swiss Biobanking Platform (SBP) offers three labels, reflecting increasing l
 | **Level** | Entry | Intermediate | Highest |
 | **Main focus** | Governance and legal/ethical compliance | Standardised operational processes | Quality management system (QMS) and continuous improvement |
 | **Assessment** | Remote: document review and online meeting | Document review and on-site visit | Document review and on-site visit |
-| **Criteria based on** | Swiss law (Human Research Act and Ordinance), Declaration of Taipei, SBP recommendations | International standards and guidelines (OECD, IARC, ISBER, ISO — mainly ISO 20387), SBP recommendations | International standards and guidelines (OECD, IARC, ISBER, ISO — mainly ISO 20387), SBP recommendations |
+| **Criteria based on** | Ethical and legal requirements (Governance scoring), see [below](#criteria) | Good Biobanking Practices (Quality scoring), see [below](#criteria) | Good Biobanking Practices (Quality scoring), see [below](#criteria) |
+
+### Criteria
+
+=== "VITA — ethical and legal requirements"
+
+    Criteria based on ethical and legal requirements concern the **Governance scoring** and are based on four legal and ethical documents:
+
+    - [Human Research Act (HRA), 30 September 2011](https://www.bag.admin.ch/en/human-research-legislation){ target="_blank" }
+    - [Human Research Ordinance (HRO), 20 September 2013](https://www.bag.admin.ch/en/human-research-legislation){ target="_blank" }
+    - [Declaration of Taipei (WMA), October 2016](https://www.wma.net/policies-post/wma-declaration-of-taipei-on-ethical-considerations-regarding-health-databases-and-biobanks/){ target="_blank" }
+    - [European Recommendation on research on biological materials of human origin (CM/Rec(2016)6) of 16 May 2016](https://search.coe.int/cm/Pages/result_details.aspx?ObjectId=090000168064e8ff){ target="_blank" }
+
+=== "NORMA and OPTIMA — Good Biobanking Practices"
+
+    Criteria based on Good Biobanking Practices concern the **Quality scoring** and are based on the following guidelines and standards:
+
+    - [OECD guidelines for biological resource centres, 2007](https://www.oecd.org/en/publications/oecd-best-practice-guidelines-for-biological-resource-centres_9789264128767-en.html){ target="_blank" }
+    - [IARC guidelines for biobanks, 2017](https://publications.iarc.who.int/551){ target="_blank" }
+    - [ISBER recommendations for repositories, 2018](https://www.isber.org/page/BPR){ target="_blank" }
+    - NF S 96-900 standard for the management of biological resource centres, 2011
+    - [ISO 9001 standard for quality management systems, 2015](https://www.iso.org/standard/62085.html){ target="_blank" }
+
 
 ## SBP NORMA Label
 
