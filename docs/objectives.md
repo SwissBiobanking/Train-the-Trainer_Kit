@@ -5,11 +5,11 @@ By the end of the training, participants will be able to:
 ## Knowledge
 
 1. Explain the purpose, principles and value of the SBP NORMA Label and the SBP OPTIMA Label.
-2. Describe the requirements for biobank operations, including sample collection, processing, storage, transport, IT, risk management and quality management systems.
-3. Apply the **criteria and indicators** used for the SBP NORMA Label and the SBP OPTIMA Label.
+2. Describe the requirements of each label for biobank operations, including sample collection, processing, storage, transport, distribution, IT, risk management and quality management systems.
+3. Apply the **criteria** and understand **indicators** used for the SBP NORMA Label and the SBP OPTIMA Label.
 
 !!! note "What a compliance review checks"
-    A compliance review verifies whether the processes of the assessed biobank meet the requirements of the label. These requirements are documented in the SBP quality management manual, through procedures and forms.
+    A compliance review verifies whether the processes of the assessed biobank meet the requirements of the label. These requirements are documented in the SBP quality management manual, through procedures, forms and records.
 
 ## Skills
 
