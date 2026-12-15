@@ -61,7 +61,25 @@ Process management
 Methods and quality control
 :   Validation of methods and the quality control strategy.
 
-**Support documents** for biobanks (SOP templates and datasets): Biological Material Management, Equipment Management, Personnel Management, Quality Control Strategy Implementation, Validation of Methods, and datasets for human, veterinary and bacterial collections.
+**Support documents** for biobanks, from the [SBP document library](https://swissbiobanking.ch/documents/){ target="_blank" }:
+
+??? info "NORMA SOP templates and datasets"
+    **SOP templates (PDF)**
+
+    - [Biological Material Management](https://swissbiobanking.ch/download/?doc_id=1789&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/1.03.001-SOP-Biological-Material-Management.pdf){ target="_blank" }
+    - [Equipment Management](https://swissbiobanking.ch/download/?doc_id=1773&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/1.02.002-SOP-Equipment-Management.pdf){ target="_blank" }
+    - [Personnel Management](https://swissbiobanking.ch/download/?doc_id=1784&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/1.02.001-SOP-Personnel-Management.pdf){ target="_blank" }
+    - [Quality Control Strategy Implementation](https://swissbiobanking.ch/download/?doc_id=1805&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/1.04.005-SOP-Quality-control-strategy-implementation.pdf){ target="_blank" }
+    - [Validation of Methods](https://swissbiobanking.ch/download/?doc_id=1798&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/1.03.002-SOP-Validation-of-Methods.pdf){ target="_blank" }
+
+    **Datasets** (CORE dataset as PDF; CORE + EXTENDED dataset as Excel)
+
+    | Collection | Liquid | Tissue |
+    |---|---|---|
+    | **Human** | [CORE (PDF)](https://swissbiobanking.ch/download/?doc_id=1891&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP_CoreDataset_HumanLiquid.pdf){ target="_blank" } · [CORE + EXTENDED (Excel)](https://swissbiobanking.ch/download/?doc_id=1891&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP-Dataset_Human-Liquid.xlsx){ target="_blank" } | [CORE (PDF)](https://swissbiobanking.ch/download/?doc_id=1891&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP_CoreDataset_HumanTissue.pdf){ target="_blank" } · [CORE + EXTENDED (Excel)](https://swissbiobanking.ch/download/?doc_id=1891&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP-Dataset_Human-Tissue.xlsx){ target="_blank" } |
+    | **Veterinary** | [CORE (PDF)](https://swissbiobanking.ch/download/?doc_id=1900&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP_CoreDataset_VetLiquid.pdf){ target="_blank" } · [CORE + EXTENDED (Excel)](https://swissbiobanking.ch/download/?doc_id=1900&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP-Dataset_Veterinary-Liquid.xlsx){ target="_blank" } | [CORE (PDF)](https://swissbiobanking.ch/download/?doc_id=1900&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP_CoreDataset_VetTissue.pdf){ target="_blank" } · [CORE + EXTENDED (Excel)](https://swissbiobanking.ch/download/?doc_id=1900&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP-Dataset_Veterinary-Tissue.xlsx){ target="_blank" } |
+    | **Bacteria** | [CORE (PDF)](https://swissbiobanking.ch/download/?doc_id=1909&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP_CoreDataset_Bacteria.pdf){ target="_blank" } · [CORE + EXTENDED (Excel)](https://swissbiobanking.ch/download/?doc_id=1909&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP-Dataset_Bacteria.xlsx){ target="_blank" } | — |
+
 
 ## SBP OPTIMA Label
 
@@ -81,7 +99,23 @@ Continuous improvement
 Risk and sustainability
 :   Risk management, biosafety, business model and cost recovery.
 
-**Support documents** for biobanks (SOP templates): Quality Manual, Documentation Management, Internal Audit, Non-conformity Management, Improvement Management, Risk Management, and a Service Level Agreement template.
+**Support documents** for biobanks, from the [SBP document library](https://swissbiobanking.ch/documents/){ target="_blank" }:
+
+??? info "OPTIMA templates and SOPs"
+    **Templates**
+
+    - [Quality Manual (OPTIMA Label), Word](https://swissbiobanking.ch/download/?doc_id=1623&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP-Quality-Manual.docx){ target="_blank" }
+    - [Quality Handbook for Biobanks (ISO 20387), Zenodo](https://zenodo.org/records/18197175){ target="_blank" }
+    - [Service Level Agreement template, Word](https://swissbiobanking.ch/download/?doc_id=1842&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/SBP-SLA-template-v1.0.docx){ target="_blank" }
+
+    **SOP templates (PDF)**
+
+    - [Documentation Management](https://swissbiobanking.ch/download/?doc_id=1824&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/1.04.001-SOP-Document-Management.pdf){ target="_blank" }
+    - [Internal Audit](https://swissbiobanking.ch/download/?doc_id=1833&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/1.04.004-SOP-Internal-Audit.pdf){ target="_blank" }
+    - [Non-conformity Management](https://swissbiobanking.ch/download/?doc_id=1810&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/1.04.002-SOP-Non-Conformity-Management.pdf){ target="_blank" }
+    - [Improvement Management](https://swissbiobanking.ch/download/?doc_id=1817&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/1.04.003-SOP-Improvement-Management.pdf){ target="_blank" }
+    - [Risk Management](https://swissbiobanking.ch/download/?doc_id=1836&file=https://swissbiobanking.ch/wp-content/uploads/2026/01/1.04.006-SOP-Risk_Management.pdf){ target="_blank" }
+
 
 !!! tip "NORMA and OPTIMA in one sentence"
     **NORMA** checks that the biobank's processes are standardised and controlled. **OPTIMA** checks that the biobank has a quality management system that keeps those processes improving over time.
