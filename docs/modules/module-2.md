@@ -14,14 +14,9 @@ The **biobankSQAN** is the online platform developed by the Swiss Biobanking Pla
 
 The biobankSQAN, at [www.biobanksqan.ch](https://www.biobanksqan.ch){ target="_blank" }, has three uses:
 
-FIND
-:   A public directory to search for a biobank, a sample type, or a biobank infrastructure and its services, with filters.
-
-REGISTER
-:   Register a new biobank or biobank infrastructure by completing a questionnaire of about **250 questions**.
-
-VIEW
-:   Open the profile of a biobank or infrastructure that is already registered, to update it and see its quality score.
+- **FIND**: A public directory to search for a biobank, a sample type, or a biobank infrastructure and its services, with filters.
+- **REGISTER**: Register a new biobank or biobank infrastructure by completing a questionnaire of about **250 questions**.
+- **VIEW**: Open the profile of a biobank or infrastructure that is already registered, to update it and see its quality score.
 
 The quality score helps biobanks strengthen their practices by identifying areas for improvement. Each score comes with an explanation of the requirements.
 
