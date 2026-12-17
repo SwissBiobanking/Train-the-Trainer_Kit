@@ -100,7 +100,7 @@
 
 /* Module 2: label symbols and colours in the SQAN table */
 .md-typeset img.label-icon { height: 2.2rem; width: auto; vertical-align: middle; }
-.md-typeset .sym-r { display: inline-flex; align-items: center; justify-content: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: #e6e6ef; color: #000064; font-weight: 700; }
+.md-typeset .sym-r { display: inline-flex; align-items: center; justify-content: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: #b3b2b2; color: #4c4c4c; font-weight: 700; font-size: 0.75rem; }
 .md-typeset tr:has(.label-icon) td, .md-typeset tr:has(.sym-r) td { vertical-align: middle; }
 .md-typeset .c-vita { color: #4f8a40; font-weight: 700; }
 .md-typeset .c-norma { color: #c77a00; font-weight: 700; }
