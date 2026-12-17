@@ -141,6 +141,8 @@ The SBP Labels are **not** an ISO accreditation, which can only be granted by an
 
 ## Videos
 
+Two short videos presenting the SBP NORMA and SBP OPTIMA Labels.
+
 **CS-BIQ — Quality Label NORMA**
 
 <div class="video-embed">
