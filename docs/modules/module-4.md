@@ -15,7 +15,7 @@ Experienced assessors make these mistakes too. Knowing them in advance helps you
 
 Biobank personnel should have enough time to explain their activities, experience and processes. This is essential for understanding how the biobank operates and for adapting the review to its specific context.
 
-However, assessors should remain in control of the compliance review and actively seek objective evidence related to the SBP Label requirements. If discussions or explanations become too long, there may not be enough time to assess other important areas. Review time is limited, and so are the attention and availability of everyone involved.
+However, assessors should remain in control of the compliance review and actively seek objective evidence related to the SBP Label requirements. If discussions or explanations become too long, there may not be enough time to assess other important areas. Review time is limited, and so are the attention and availability of everyone involved. As a guide, plan the compliance review to last **about 4 hours at most**, and agree on a **timeline and schedule with the biobank in advance**.
 
 !!! tip "Good practice"
     Keep a balance between **listening**, **asking targeted questions**, **reviewing evidence** and **observing practices**.
