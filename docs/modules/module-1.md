@@ -120,7 +120,7 @@ All human and non-human biobanks that collect, store or manage biological sample
 2. **Expert review.** SBP reviews the biobank's answers to the questionnaire and its documents, then holds an online meeting (VITA) or an on-site visit (NORMA, OPTIMA).
 3. **Feedback.** SBP sends a report with observations and recommendations, plus support materials such as SOP templates (where needed).
 4. **Award and follow-up every 2 years.** Biobanks that meet the requirements receive the label. A review every 2 years checks continued compliance and keeps the information up to date.
-5. **Visibility.** Labelled biobanks can be listed in the Swiss catalogue (SBP NExT) and the BBMRI-ERIC Directory. They receive a certificate and a communication kit.
+5. **Visibility.** Labelled biobanks can be listed in the Swiss catalogue (SBP NExT) and the BBMRI-ERIC Directory. They receive a certificate and a communication kit, i.e. materials to display the label on their website and in other communication.
 
 **Typical timing:** about two weeks for the document review, then about two weeks after the compliance review to write the report and award the label. The biobank's own preparation time also affects the timeline.
 
