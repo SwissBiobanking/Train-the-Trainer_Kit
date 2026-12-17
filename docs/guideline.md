@@ -48,7 +48,7 @@ Once the evidence is collected:
 
 1. Score each criterion in the SQAN.
 2. Identify missing requirements and gaps, and write the related recommendations as comments.
-3. Propose minimal corrective actions.
+3. Propose corrective actions.
 4. Draft the preliminary report.
 
 ## Step 4 — Communicate the findings
