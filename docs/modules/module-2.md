@@ -90,17 +90,10 @@ The administrator role can be handed over to someone else in the *Admin* tab.
 
 **Tabs in a biobank profile:**
 
-Summary
-:   The characteristics of the biobank or infrastructure. **Public.**
-
-Dashboard
-:   Activity indicators (biobanks only).
-
-Quality indicators
-:   The biobank's score against SBP's quality criteria.
-
-Admin
-:   Access management. Visible to the administrator only.
+- **Summary**: The characteristics of the biobank or infrastructure. **Public.**
+- **Dashboard**: Activity indicators (biobanks only).
+- **Quality indicators**: The biobank's score against SBP's quality criteria.
+- **Admin**: Access management. Visible to the administrator only.
 
 **What is public and what is confidential:**
 
