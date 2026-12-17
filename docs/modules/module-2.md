@@ -37,9 +37,6 @@ Any type of biobank can register and evaluate its organisation in the biobankSQA
 | **Quality evaluation** (process, resource and quality assurance management) | Yes | Yes |
 | **Dashboard** (activity indicators) | Yes | No |
 
-!!! note "Biobanks not regulated by the HRA"
-    The governance score (VITA Label) is designed for human biobanks for research regulated by the HRA, so it does not appear for other biobanks, e.g. diagnostic or animal biobanks. Their specific requirements are still explained in the *Quality indicators* tab.
-
 ## Requirements and documentation
 
 **What the answers must describe:** answers must reflect **current practices that are already implemented**, not practices planned for the future. Once new practices are in place, the biobank updates its answers. SBP recommends updating at least **once a year** and sends a reminder.
