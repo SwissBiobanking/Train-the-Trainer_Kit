@@ -104,14 +104,9 @@ The administrator role can be handed over to someone else in the *Admin* tab.
 
 The biobankSQAN assesses **47 mandatory requirements** in four categories:
 
-Governance management
-:   Compliance with the law and respect of ethical considerations: management of regulatory affairs, strong governance, a transparent informed consent form, an ethical biobank regulation, a harmonised Material Transfer Agreement (MTA), and staff training.
-
-Process management and Resource management
-:   Conformity of IT infrastructure, equipment monitoring and premises control; good management of processes from consent administration to sample shipment, quality controls and validation of methods.
-
-Quality assurance management
-:   Effectiveness of the quality management system: documentation management, non-conformity management, risk management, and appropriate preventive and corrective actions.
+- **Governance management**: Compliance with the law and respect of ethical considerations: management of regulatory affairs, strong governance, a transparent informed consent form, an ethical biobank regulation, a harmonised Material Transfer Agreement (MTA), and staff training.
+- **Process management and Resource management**: Conformity of IT infrastructure, equipment monitoring and premises control; good management of processes from consent administration to sample shipment, quality controls and validation of methods.
+- **Quality assurance management**: Effectiveness of the quality management system: documentation management, non-conformity management, risk management, and appropriate preventive and corrective actions.
 
 **Following progress:** an audit trail records profile updates and changes to the answers, so improvements can be followed over time, globally or per category, as graphs in the *Quality indicators* tab.
 
