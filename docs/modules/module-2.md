@@ -22,6 +22,13 @@ The quality score helps biobanks strengthen their practices by identifying areas
 
 ## Eligibility: biobank or infrastructure
 
+!!! info "Definitions ([SBP Glossary](https://swissbiobanking.ch/documents/){ target="_blank" })"
+    **Biobank**
+    :   An organised entity with a governance in place, responsible for the management of biological resources. It may also be referred to as *Collection*, *Biorepository*, *Repository*, *Biological Resource Center* or *Biospecimen Resource*.
+
+    **Biobank infrastructure**
+    :   An organised facility that offers services to biobanks.
+
 Any type of biobank can register and evaluate its organisation in the biobankSQAN. Users register their structure either as a **biobank** or as a **biobank infrastructure**, and this affects what is evaluated:
 
 | | Biobank | Biobank infrastructure |
