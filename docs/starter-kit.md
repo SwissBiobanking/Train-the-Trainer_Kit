@@ -59,11 +59,12 @@ A short video series on the biobankSQAN, to watch in order. The same videos are 
 
 ## Documents & templates
 
-1. [Methods and tools for the label compliance review (friendly audit)](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/cQq7Eg84dfs6TaaLB92Loo7-EgUDkE3I7DzP9u66MOYKpmM83w){ target="_blank" }
+1. [Methods and tools for the label compliance review (friendly audit)](https://swissbiobanking-my.sharepoint.com/:b:/r/personal/valeria_dicola_swissbiobanking_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit%2FT%2Dthe%2DTrainer%5FMethods%20and%20tools%20for%20the%20Label%20Compliance%20Review%20%28friendly%20audit%29%2Epdf&parent=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit&share=cQqSRoYs3tJvS4y522B00RNEEgUDmlRYmAkSiz%5FUpb1hRTDltQ){ target="_blank" }
 2. [Code of conduct for SBP label assessors](https://swissbiobanking-my.sharepoint.com/:b:/r/personal/valeria_dicola_swissbiobanking_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit%2FCode%20of%20Conduct%20for%20SBP%20labels%20Auditors%2Epdf&parent=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit&share=cQr3MLvRl4dRTb5QYEEBGfuQEgUDm7mwDrfwnhOxj2rSEPY6iQ){ target="_blank" }
 3. [Common mistakes in compliance reviews (Module 4)](modules/module-4.md)
 4. [Overview of the label process — SBP NORMA & SBP OPTIMA](https://swissbiobanking-my.sharepoint.com/:b:/g/personal/valeria_dicola_swissbiobanking_ch/IQAfOQzynlS_TYGCYHH9qYx-AWR6fVSx8zO7NRT0rc9HYRg?e=xEvXGN){ target="_blank" }
 5. [FAQ — biobank SQAN](https://swissbiobanking.sharepoint.com/:b:/g/IQBXGbzxBs2DVrLvSDFsW0_7Afd2Sv7RWlZcPkGCOK-c7UA?e=KPcCgh){ target="_blank" }
-6. Compliance review report template *(coming soon)*
-7. SQAN scoring grid *(coming soon)*
-8. [SBP Label certificate template (Canva, SBP team only)](https://canva.link/1m12fjsq6ttj5s9){ target="_blank" }
+6. Compliance review report templates:
+    - [SBP NORMA Label compliance review report template (PDF)](https://swissbiobanking-my.sharepoint.com/:b:/r/personal/valeria_dicola_swissbiobanking_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit%2FNORMA%5FCompliance%5FReview%5FReport%5Ftemplate%2Epdf&parent=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit&share=cQpsXs0c8YGYTJ5zf4SYLwn0EgUDP59imgtbtv3VzjDMGz6n6g){ target="_blank" }
+    - [SBP OPTIMA Label compliance review report template (PDF)](https://swissbiobanking-my.sharepoint.com/:b:/r/personal/valeria_dicola_swissbiobanking_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit%2FOPTIMA%5FCompliance%5FReview%5FReport%5Ftemplate%2Epdf&parent=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit&share=cQqppneVsrvtT7pXTuBd8z4UEgUDeueI0R65Ei0R2%2DUzBZr%5F%2DA){ target="_blank" }
+7. [SBP Label certificate template (Canva, SBP team only)](https://canva.link/1m12fjsq6ttj5s9){ target="_blank" }
