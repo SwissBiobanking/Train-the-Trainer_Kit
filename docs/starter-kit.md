@@ -61,7 +61,7 @@ A short video series on the biobankSQAN, to watch in order. The same videos are 
 ## Documents & templates
 
 1. [Methods and tools for the label compliance review (friendly audit)](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/cQq7Eg84dfs6TaaLB92Loo7-EgUDkE3I7DzP9u66MOYKpmM83w){ target="_blank" }
-2. [Code of conduct for SBP label assessors](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQAlfN_DUTmBR5UdZJIXVDsQATBSQSitBaS2PLuwj-i-bwU?e=ZD1mAK){ target="_blank" }
+2. [Code of conduct for SBP label assessors](https://swissbiobanking-my.sharepoint.com/:b:/r/personal/valeria_dicola_swissbiobanking_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit%2FCode%20of%20Conduct%20for%20SBP%20labels%20Auditors%2Epdf&parent=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit&share=cQr3MLvRl4dRTb5QYEEBGfuQEgUDm7mwDrfwnhOxj2rSEPY6iQ){ target="_blank" }
 3. [Common mistakes in compliance reviews (Module 4)](modules/module-4.md)
 4. [Overview of the label process — SBP NORMA & SBP OPTIMA](https://swissbiobanking-my.sharepoint.com/:b:/g/personal/valeria_dicola_swissbiobanking_ch/IQAfOQzynlS_TYGCYHH9qYx-AWR6fVSx8zO7NRT0rc9HYRg?e=xEvXGN){ target="_blank" }
 5. [FAQ — biobank SQAN](https://swissbiobanking.sharepoint.com/:b:/g/IQBXGbzxBs2DVrLvSDFsW0_7Afd2Sv7RWlZcPkGCOK-c7UA?e=KPcCgh){ target="_blank" }

@@ -122,4 +122,4 @@ SBP Label assessors are expected to demonstrate the following principles and beh
 
 ## Material
 
-- [Code of Conduct for SBP Label assessors, with declaration to sign (Word, SBP team only)](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQAlfN_DUTmBR5UdZJIXVDsQATBSQSitBaS2PLuwj-i-bwU?e=ZD1mAK){ target="_blank" }
+- [Code of Conduct for SBP Label assessors, with declaration to sign](https://swissbiobanking-my.sharepoint.com/:b:/r/personal/valeria_dicola_swissbiobanking_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit%2FCode%20of%20Conduct%20for%20SBP%20labels%20Auditors%2Epdf&parent=%2Fpersonal%2Fvaleria%5Fdicola%5Fswissbiobanking%5Fch%2FDocuments%2FCS%2DBIQ%20TTT%20Kit&share=cQr3MLvRl4dRTb5QYEEBGfuQEgUDm7mwDrfwnhOxj2rSEPY6iQ){ target="_blank" }
