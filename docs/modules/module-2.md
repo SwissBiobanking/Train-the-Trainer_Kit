@@ -45,10 +45,10 @@ Any type of biobank can register and evaluate its organisation in the biobankSQA
 
 | Symbol | Questions used for |
 |---|---|
-| **R** | Generating the biobank regulation |
-| **V** | Legal and ethical scoring (governance), corresponding to the **SBP VITA Label** |
-| **N** | Process management scoring, corresponding to the **SBP NORMA Label** |
-| **O** | Quality assurance management scoring, corresponding to the **SBP OPTIMA Label** |
+| <span class="sym-r">R</span> | Generating the biobank regulation |
+| ![V](../assets/images/label-vita.png){ .label-icon } | Legal and ethical scoring (governance), corresponding to the <span class="c-vita">SBP VITA Label</span> |
+| ![N](../assets/images/label-norma.png){ .label-icon } | Process management scoring, corresponding to the <span class="c-norma">SBP NORMA Label</span> |
+| ![O](../assets/images/label-optima.png){ .label-icon } | Quality assurance management scoring, corresponding to the <span class="c-optima">SBP OPTIMA Label</span> |
 
 **Reference documents behind the criteria:**
 
