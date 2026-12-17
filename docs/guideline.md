@@ -71,4 +71,4 @@ Send an email to the biobank that:
 
 - Finalise the compliance review report.
 - Give the final decision: **Approved** or **Pending**.
-- If approved, issue the label with its validity and the next evaluation date (every 2 years).
+- If approved, issue the label with its validity and the next evaluation date (e.g. every 2 years).
