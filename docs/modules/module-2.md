@@ -1,6 +1,6 @@
 # Module 2 — SQAN training
 
-The **biobankSQAN** is the online platform developed by the Swiss Biobanking Platform (SBP) where biobanks register, describe their organisation and practices, and receive a quality score. It is the **starting point of every SBP Label**: as an assessor, you will work with a biobank's SQAN answers and score before every compliance review.
+The **biobankSQAN** is the online platform developed by the Swiss Biobanking Platform (SBP) where biobanks register, describe their organisation and practices, and receive a quality score. It is the **starting point of every SBP Label**: as an assessor, you will work with a biobank's SQAN answers and scores before every compliance review.
 
 ## Topics
 
