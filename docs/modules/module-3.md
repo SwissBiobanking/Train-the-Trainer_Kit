@@ -63,6 +63,6 @@ Draw conclusions from **objective evidence, not assumptions**. Where possible, v
 
 ## Material
 
-- [Methods and tools for the label compliance review (friendly audit) (Word)](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQB8feFFBfIaSZsQlvJ27cmhAR7dYLtXLixleD6iSZ7AwiM?e=4cTo4h){ target="_blank" }
-- [SBP NORMA Label checklist (Excel, SBP team only)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/IQDJ6S-btOaZRZTfPHESbxdFASX2Edt_x02CelhPn5Np3zI?e=vf1R79){ target="_blank" }
-- [SBP OPTIMA Label checklist (Excel, SBP team only)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/IQDDiOAPgJ97ToOWmNhqo5skAY3xyLtYb687NIiD4vYJws0?e=sFe23v){ target="_blank" }
+- [Methods and tools for the label compliance review (friendly audit) (Word)](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/cQq7Eg84dfs6TaaLB92Loo7-EgUDkE3I7DzP9u66MOYKpmM83w){ target="_blank" }
+- [SBP NORMA Label checklist (Excel, SBP team only)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/cQrJ6S-btOaZRZTfPHESbxdFEgUD3ey4j5lQOGnRNZ4AVqQdyA){ target="_blank" }
+- [SBP OPTIMA Label checklist (Excel, SBP team only)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/cQrDiOAPgJ97ToOWmNhqo5skEgUDUXTkJNBZ7VBCO0Ikn5d0Mw){ target="_blank" }

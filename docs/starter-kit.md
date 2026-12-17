@@ -55,12 +55,12 @@ A short video series on the biobankSQAN, to watch in order. The same videos are 
 
 ## Checklists
 
-1. [SBP NORMA Label checklist (Excel, SBP team only)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/IQDJ6S-btOaZRZTfPHESbxdFASX2Edt_x02CelhPn5Np3zI?e=vf1R79){ target="_blank" }
-2. [SBP OPTIMA Label checklist (Excel, SBP team only)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/IQDDiOAPgJ97ToOWmNhqo5skAY3xyLtYb687NIiD4vYJws0?e=sFe23v){ target="_blank" }
+1. [SBP NORMA Label checklist (Excel, SBP team only)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/cQrJ6S-btOaZRZTfPHESbxdFEgUD3ey4j5lQOGnRNZ4AVqQdyA){ target="_blank" }
+2. [SBP OPTIMA Label checklist (Excel, SBP team only)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/cQrDiOAPgJ97ToOWmNhqo5skEgUDUXTkJNBZ7VBCO0Ikn5d0Mw){ target="_blank" }
 
 ## Documents & templates
 
-1. [Methods and tools for the label compliance review (friendly audit)](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQB8feFFBfIaSZsQlvJ27cmhAR7dYLtXLixleD6iSZ7AwiM?e=4cTo4h){ target="_blank" }
+1. [Methods and tools for the label compliance review (friendly audit)](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/cQq7Eg84dfs6TaaLB92Loo7-EgUDkE3I7DzP9u66MOYKpmM83w){ target="_blank" }
 2. [Code of conduct for SBP label assessors](https://swissbiobanking-my.sharepoint.com/:w:/g/personal/valeria_dicola_swissbiobanking_ch/IQAlfN_DUTmBR5UdZJIXVDsQATBSQSitBaS2PLuwj-i-bwU?e=ZD1mAK){ target="_blank" }
 3. [Common mistakes in compliance reviews (Module 4)](modules/module-4.md)
 4. [Overview of the label process — SBP NORMA & SBP OPTIMA](https://swissbiobanking-my.sharepoint.com/:b:/g/personal/valeria_dicola_swissbiobanking_ch/IQAfOQzynlS_TYGCYHH9qYx-AWR6fVSx8zO7NRT0rc9HYRg?e=xEvXGN){ target="_blank" }
