@@ -50,9 +50,6 @@ A short video series on the biobankSQAN, to watch in order. The same videos are 
   <iframe src="https://player.vimeo.com/video/1252383609?h=d3b5222e3f" title="4. SQAN - Tips and conclusion" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
 </div>
 
-!!! note "Coming soon"
-    - **How to perform a compliance review, step by step** — screen recording with voice-over
-
 ## Checklists
 
 1. [SBP NORMA Label checklist (Excel, SBP team only)](https://swissbiobanking-my.sharepoint.com/:x:/g/personal/valeria_dicola_swissbiobanking_ch/cQrJ6S-btOaZRZTfPHESbxdFEgUD3ey4j5lQOGnRNZ4AVqQdyA){ target="_blank" }
