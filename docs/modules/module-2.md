@@ -33,7 +33,7 @@ Any type of biobank can register and evaluate its organisation in the biobankSQA
 
 | | Biobank | Biobank infrastructure |
 |---|---|---|
-| **Governance evaluation** (legal and ethical, VITA) | Yes, for human biobanks for research regulated by the Human Research Act (HRA) | No |
+| **Governance evaluation** (legal and ethical, VITA) | Yes | No |
 | **Quality evaluation** (process, resource and quality assurance management) | Yes | Yes |
 | **Dashboard** (activity indicators) | Yes | No |
 
