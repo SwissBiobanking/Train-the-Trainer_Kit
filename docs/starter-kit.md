@@ -4,6 +4,8 @@
 
 ### SBP NORMA and SBP OPTIMA Labels: what they mean
 
+Two short videos presenting the SBP NORMA and SBP OPTIMA Labels. The same videos are in [Module 1](modules/module-1.md#videos).
+
 **CS-BIQ — Quality Label NORMA**
 
 <div class="video-embed">
